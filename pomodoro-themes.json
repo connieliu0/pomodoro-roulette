@@ -1,0 +1,124 @@
+{
+  "themes": [
+    {
+      "name": "Brain Cell Lease",
+      "description": "Your one brain cell signed a 52-minute lease. The break is its smoke break.",
+      "focusMinutes": 52,
+      "breakMinutes": 17
+    },
+    {
+      "name": "Union Contract",
+      "description": "Your body formed a union. This is the contract they negotiated.",
+      "focusMinutes": 90,
+      "breakMinutes": 20
+    },
+    {
+      "name": "Flowmodoro",
+      "description": "You stop when the snack cabinet wins. It always wins.",
+      "focusMinutes": null,
+      "breakMinutes": null
+    },
+    {
+      "name": "One Slide Guy",
+      "description": "The only ratio your productivity guru knows. He has one (1) slide.",
+      "focusMinutes": 25,
+      "breakMinutes": 5
+    },
+    {
+      "name": "One Episode Rule",
+      "description": "One focus block = one episode. We're not here to judge. (We're judging.)",
+      "focusMinutes": 45,
+      "breakMinutes": 15
+    },
+    {
+      "name": "Cat Schedule",
+      "description": "Work a little. Reward a lot. Your cat's schedule, basically.",
+      "focusMinutes": 15,
+      "breakMinutes": 45
+    },
+    {
+      "name": "After This Video",
+      "description": "Two minutes of guilt, twenty-three of 'I'll start after this video.'",
+      "focusMinutes": 2,
+      "breakMinutes": 23
+    },
+    {
+      "name": "Bathroom Pilgrimage",
+      "description": "One meeting block of focus. One bathroom-and-snack pilgrimage.",
+      "focusMinutes": 50,
+      "breakMinutes": 10
+    },
+    {
+      "name": "Chaos Mode",
+      "description": "Your schedule is a vibe. The vibe is 'I made it up in the shower.'",
+      "focusMinutes": null,
+      "breakMinutes": null
+    },
+    {
+      "name": "Nap Window",
+      "description": "Deep work plus a nap window. You're not lazy, you're 'optimizing.'",
+      "focusMinutes": 90,
+      "breakMinutes": 30
+    },
+    {
+      "name": "Squirrel-Friendly",
+      "description": "Two minutes before the next shiny thing steals you.",
+      "focusMinutes": 10,
+      "breakMinutes": 2
+    },
+    {
+      "name": "Silent Scream",
+      "description": "Grindset. The break is for hydration and one (1) silent scream.",
+      "focusMinutes": 120,
+      "breakMinutes": 5
+    },
+    {
+      "name": "Therapist Questions",
+      "description": "One minute on, one day off. It's called 'balance.' Your therapist has questions.",
+      "focusMinutes": 1,
+      "breakMinutes": 1440
+    },
+    {
+      "name": "Power Hour",
+      "description": "60 minutes of focus. Or 60 minutes of staring at the wall. Same receipt.",
+      "focusMinutes": 60,
+      "breakMinutes": null
+    },
+    {
+      "name": "Universe Confused",
+      "description": "One blink of work, one lifetime of break. The universe is confused.",
+      "focusMinutes": 0.016,
+      "breakMinutes": 525600
+    },
+    {
+      "name": "The Absurdist",
+      "description": "Different units, same chaos. Your calendar is a polite suggestion.",
+      "focusMinutes": null,
+      "breakMinutes": null
+    },
+    {
+      "name": "We Stopped Counting",
+      "description": "Fifty of something. We stopped counting. So did you.",
+      "focusMinutes": 50,
+      "breakMinutes": 17
+    },
+    {
+      "name": "Crunch Time",
+      "description": "Short focus, shorter break. You're not procrastinating, you're 'sprinting.'",
+      "focusMinutes": 5,
+      "breakMinutes": 1
+    },
+    {
+      "name": "Eternal Rest",
+      "description": "Tiny work, forever break. Your ancestors are proud. Or concerned.",
+      "focusMinutes": 1,
+      "breakMinutes": 999999
+    },
+    {
+      "name": "CEO Energy",
+      "description": "Long focus, long break. You have 'back-to-backs' and 'strategic pauses.'",
+      "focusMinutes": 120,
+      "breakMinutes": 60
+    }
+  ]
+}
